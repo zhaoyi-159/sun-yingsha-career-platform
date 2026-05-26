@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+*.log
+.DS_Store
+
+# Django
+*.sqlite3
+db.sqlite3
+/media/
+/staticfiles/
+migrations/
+!*/migrations/__init__.py
+
+# 环境变量
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker
+*.pid
+
+# 微信小程序
+/miniprogram/.idea/
+/miniprogram/node_modules/
